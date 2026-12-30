@@ -1,70 +1,67 @@
-<h1 align="center">Hey, I’m Harsh Kanojiya 👋</h1>
-<p align="center"><strong>Product management &nbsp;·&nbsp; AI engineering &nbsp;·&nbsp; Backend development</strong></p>
+![Harsh Kanojiya — Product, AI and Backend Engineering](./assets/harsh.svg)
+
 <p align="center">
   <a href="https://www.linkedin.com/in/harsh-kanojiya"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
   <a href="mailto:harshkanojiya917@gmail.com"><img alt="Email Harsh" src="https://img.shields.io/badge/Email-115E59?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>
   <a href="https://leetcode.com/u/harsh917/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-24292F?style=flat-square&amp;logo=leetcode&amp;logoColor=FFA116"></a>
 </p>
 
-I’m a computer science student at **LNCTS, Bhopal**. I like figuring out where people get stuck, sketching a better flow, and writing the code to try it out.
+I’m a **CS student at LNCTS, Bhopal**. I build AI tools and backend services, and I like working out what should happen when the happy path breaks. At **Wyreflow**, I worked as a product management intern, turning market research into feature priorities and interactive prototypes.
 
-As a **Product Management Intern at Wyreflow Technology**, I worked with design, engineering, and business teams to decide which features to build first. I turned market research into roadmap priorities and mapped out user flows in interactive prototypes.
+## Selected builds
 
-Lately, one question keeps coming up in my projects 👇
+### [ValoPay ↗](https://github.com/harshh917/Valopay)  ·  Procurement with Claude
 
-> **When should an AI agent act, and when should it bring a person in?**
+Two purchase requests can each fit the budget and still exceed it together. I built ValoPay so Claude drafts the request, a person approves it, and SQLite checks the balance again inside the approval transaction.
 
-## 🛠️ What I’ve built
+```text
+Vendor quote → Claude + MCP → Editable request → Finance review
+                                                       │
+                               PDF purchase order ← Budget check
+```
 
-### [ValoPay ↗](https://github.com/harshh917/Valopay) · From vendor quote to purchase order
+`Node.js` `Express` `MCP` `Zod` `SQLite` `PDFKit`
 
-Why type the same quote into a form twice? I connected Claude to a procurement app through MCP so an employee can turn a vendor quote into an editable request. Finance gets the final say.
+### [AI Support Agent ↗](https://github.com/harshh917/AI_Support_Agent)  ·  Reply or escalate?
 
-One edge case I designed for was **two requests competing for the same budget**. ValoPay checks the balance again inside a database transaction at approval time, so the second request can’t spend money the first one already used.
+The agent searches past support conversations and drafts a reply. If the intent is unclear or the closest case is a weak match, it hands the conversation to a human.
 
-`Claude` `MCP` `Node.js` `Express` `SQLite` `Zod`
+On **200 examples across 10 intents**, the majority-class baseline got 43% accuracy by always guessing the same label. TF-IDF with logistic regression reached 46%. The bigger difference showed up in **macro F1, from 0.06 to 0.31**, which gives every intent equal weight.
 
-### [AI Customer Support Agent ↗](https://github.com/harshh917/AI_Support_Agent) · Knowing when to hand off
+`Python` `TF-IDF` `Logistic regression` `Gemini` `LLM evaluation`
 
-The agent classifies tickets into **10 intents**, finds similar resolved conversations, and drafts a reply. If the classification is uncertain or the past cases are a poor match, it routes the ticket to a person.
+### More projects
 
-I built a **200-example evaluation set** to compare classifiers and designed a separate rubric to judge reply quality. Getting the topic right is only half the job.
+| Project | Engineering focus |
+| :--- | :--- |
+| [Document Intelligence](https://github.com/harshh917/Persona-Driven-Document-Intelligence-System) | Filter sections against user constraints, rank by semantic similarity and generate titles locally with FLAN-T5. |
+| [Resume & Job Matching](https://github.com/harshh917/AI_BASED_RESUME_SCREENING_JOB_MATCHING) | Explain how individual skills contribute to a match score. FastAPI backend with 23 passing tests on SQLite. |
+| [PDF Structure Extractor](https://github.com/harshh917/High-Performance-PDF-Structure-Extractor) | Recover heading hierarchies from font sizes in PDFs without bookmarks or a trained model. |
+| [Algorithms in Java](https://github.com/harshh917/LeetCode---DSA) | My collection of LeetCode solutions and algorithm practice. |
 
-`Python` `Gemini` `TF-IDF` `Logistic regression` `LLM evaluation`
-
-### [PDF Structure Extractor ↗](https://github.com/harshh917/High-Performance-PDF-Structure-Extractor) · Finding structure without bookmarks
-
-I used font-size patterns to identify headings and build an outline, then profiled memory use while processing large PDFs. The parser runs without a trained model.
-
-`Python` `pdfplumber` `Statistical analysis` `Memory profiling`
-
-## 🧰 How I work
-
-| Area | Skills and tools |
-| --- | --- |
-| Product & growth | User flows, wireframing, prototyping, feature prioritization, competitive research, go-to-market planning |
-| AI & search | AI agents, retrieval-augmented generation (RAG), semantic search, Sentence Transformers, FLAN-T5, MCP |
-| Engineering | Python, Java, JavaScript, FastAPI, Node.js, Express, REST APIs, React |
-| Data & evaluation | SQL, MySQL, SQLite, MongoDB, classification metrics, baseline comparisons, integration testing |
-| Infrastructure | Docker, Google Cloud, Git, GitHub |
+## Toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,java,js,react,nodejs,fastapi,mysql,docker,gcp,git&amp;perline=5" alt="Python, Java, JavaScript, React, Node.js, FastAPI, MySQL, Docker, Google Cloud and Git" width="240">
 </p>
 
-## 🎤 Beyond the code
+**Engineering** &nbsp; REST APIs, SQL, MongoDB, integration tests, memory profiling<br>
+**AI** &nbsp; RAG, sentence transformers, semantic search, MCP, model evaluation<br>
+**Product** &nbsp; Competitive research, prioritisation, user flows, prototyping, launch planning
+
+## Community
 
 - **E-Cell LNCTS** — Led our team to the grand finals of IIT Bombay’s National Entrepreneurship Challenge in 2024 and 2025, with a top 50 national ranking.
 - **IEEE LNCTS** — Branch Chair since March 2026.
 - **GDG LNCTS** — Led cloud workshops for 100+ students as Cloud Technical Lead.
 
-## 🐍 My contribution graph, with a twist
+## Contribution snake
 
 ![Snake animation tracing Harsh’s GitHub contributions](https://raw.githubusercontent.com/harshh917/harshh917/output/snake.svg)
 
 [Explore the Snake repo ↗](https://github.com/harshh917/snake)
 
-## 📊 GitHub dashboard
+## GitHub activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshh917&amp;theme=tokyonight" alt="Harsh’s GitHub stats" width="48%">

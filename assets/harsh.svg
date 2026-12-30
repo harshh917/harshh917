@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<title>Harsh Kanojiya — Product, AI and backend engineering</title>
+<defs>
+ <linearGradient id="base" x2="1" y2=".25"><stop stop-color="#071424"/><stop offset=".55" stop-color="#101935"/><stop offset="1" stop-color="#291954"/></linearGradient>
+ <linearGradient id="wire"><stop stop-color="#46ebda"/><stop offset="1" stop-color="#c09aff"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#bbcaff" opacity=".2"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#base)"/>
+<rect width="1200" height="300" rx="22" fill="url(#dots)"/>
+<g font-family="monospace" font-size="21" fill="#6bf5db"><text x="60" y="75">$ whoami</text><rect x="175" y="56" width="11" height="22" opacity=".8"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="54" y="166" font-size="82" font-weight="700" letter-spacing="-3" fill="#f4f8ff">Harsh Kanojiya</text>
+<text x="60" y="231" font-size="29" fill="#c7d7ff">Product  /  AI systems  /  Backend engineering</text></g>
+<g fill="none" stroke="url(#wire)" stroke-width="3">
+<path d="M754 66h79l84 84h172M754 234h79l84-84M754 150h163l84-84h88M917 150l84 84h88"/>
+</g>
+<g fill="#102344" stroke="#5ae5dd" stroke-width="4">
+<circle cx="754" cy="66" r="8"/><circle cx="754" cy="150" r="8"/><circle cx="754" cy="234" r="8"/></g>
+<g fill="#291950" stroke="#c39cff" stroke-width="4">
+<circle cx="1089" cy="66" r="8"/><circle cx="1089" cy="150" r="8"/><circle cx="1089" cy="234" r="8"/></g>
+<rect x="862" y="102" width="110" height="96" rx="22" fill="#101933" stroke="url(#wire)" stroke-width="3"/>
+<text x="917" y="164" font-family="monospace" font-size="42" text-anchor="middle" fill="#f7fbff">&lt;/&gt;</text></svg>
